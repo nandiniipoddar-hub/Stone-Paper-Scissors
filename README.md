@@ -11,4 +11,4 @@ A simple Stone Paper Scissors game built using Python.
 - Python
 
 ## Author
-Nandini Kumari
+Nandini Poddar
